@@ -110,8 +110,8 @@
   - EnergyMagRifleDisabler
   - EnergyMagRifleLethal
   technologyPrerequisites:
-  - WeaponLaserCellSMGTech
-  position: 5,-2
+  - WaveParticleHarnessing
+  position: 6,1
 
 # Tier 3
 
